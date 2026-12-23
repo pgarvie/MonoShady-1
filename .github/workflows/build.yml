@@ -40,5 +40,5 @@ jobs:
           Copy-Item README.md dist
       - uses: actions/upload-artifact@v4
         with:
-          name: MonoShady-1-1.0.0-win64-vst3
+          name: MonoShady-1-0.1.2-win64-vst3
           path: dist

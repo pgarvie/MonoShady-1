@@ -1,4 +1,4 @@
-# MonoShady-1 — version 1.0.0
+# MonoShady-1 — version 0.1.2
 
 A monophonic analog-style synthesizer plugin (VST3 / Standalone, JUCE 8 + CMake) by PLEXIS Labs,
 inspired by a 1979 32-key monosynth from the same family as the MegaGamma-1 (circuit documentation
